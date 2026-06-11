@@ -1,0 +1,10 @@
+{
+    "id": "suggestedfriends",
+    "name": "Suggested Friends",
+    "description": "Suggests new friends based on mutual friend connections.",
+    "keywords": ["friends", "suggestions", "social", "mutual"],
+    "version": "1.0.0",
+    "humhub": {
+        "minVersion": "1.15"
+    }
+}
